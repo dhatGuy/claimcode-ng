@@ -1,0 +1,447 @@
+[
+  {
+    "claimId": "CLM-S01",
+    "expected": [
+      "R1"
+    ],
+    "seededError": "NIN truncated to 10 digits",
+    "rules": [
+      "R1"
+    ],
+    "issues": [
+      {
+        "rule": "R1",
+        "message": "NIN \"7000000000\" must be exactly 11 digits.",
+        "fix": "Re-enter the enrollee's full 11-digit National Identification Number."
+      }
+    ],
+    "ms": 1833.394333
+  },
+  {
+    "claimId": "CLM-S02",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 1547.274166
+  },
+  {
+    "claimId": "CLM-S03",
+    "expected": [
+      "R4"
+    ],
+    "seededError": "prior ADM-BED-DAY usage 8 (8 + 4 claimed > annual limit 10)",
+    "rules": [
+      "R4"
+    ],
+    "issues": [
+      {
+        "rule": "R4",
+        "message": "Admission, ward bed-day (incl. nursing) (ADM-BED-DAY) exceeds the annual limit of 10 (already used 8, claimed 4).",
+        "fix": "Remove the excess quantity or confirm the enrollee's remaining benefit."
+      }
+    ],
+    "ms": 2177.551833
+  },
+  {
+    "claimId": "CLM-S04",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2319.8632499999994
+  },
+  {
+    "claimId": "CLM-S05",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2224.3205419999995
+  },
+  {
+    "claimId": "CLM-S06",
+    "expected": [
+      "R3"
+    ],
+    "seededError": "no PA code and no PA record for appendicectomy",
+    "rules": [
+      "R3"
+    ],
+    "issues": [
+      {
+        "rule": "R3",
+        "message": "Prior authorisation is required for PROC-APPENDICECTOMY, ADM-BED-DAY but no PA code is on the claim.",
+        "fix": "Obtain prior authorisation and add the PA code to the claim."
+      }
+    ],
+    "ms": 2620.955749999999
+  },
+  {
+    "claimId": "CLM-S07",
+    "expected": [
+      "R1"
+    ],
+    "seededError": "facility code empty",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "issues": [
+      {
+        "rule": "R1",
+        "message": "Facility code is missing.",
+        "fix": "Enter the facility code where the service was provided."
+      },
+      {
+        "rule": "R2",
+        "message": "Enrollee is registered at facility FAC-LAG-0042, but the claim facility is \"\".",
+        "fix": "Submit the claim through the enrollee's registered facility, or correct the facility code."
+      }
+    ],
+    "ms": 1293.985584
+  },
+  {
+    "claimId": "CLM-S08",
+    "expected": [
+      "R2"
+    ],
+    "seededError": "coverEnd 2026-09-30 (service date after cover ended)",
+    "rules": [
+      "R2"
+    ],
+    "issues": [
+      {
+        "rule": "R2",
+        "message": "Date of service 2026-11-08 is outside the enrollee's cover period (2026-01-01 to 2026-09-30).",
+        "fix": "Check the date of service against the enrollee's cover period."
+      }
+    ],
+    "ms": 1461.2352919999994
+  },
+  {
+    "claimId": "CLM-S09",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 1238.0094580000004
+  },
+  {
+    "claimId": "CLM-S10",
+    "expected": [
+      "R6"
+    ],
+    "seededError": "identical earlier copy in claim-history.json (submittedOn 2026-11-28)",
+    "rules": [
+      "R6"
+    ],
+    "issues": [
+      {
+        "rule": "R6",
+        "message": "This is a duplicate of earlier claim CLM-S10-HIST (submitted 2026-11-28) for the same enrollee, date and services.",
+        "fix": "Remove the duplicate claim."
+      }
+    ],
+    "ms": 1281.261125000001
+  },
+  {
+    "claimId": "CLM-S11",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 1545.7626249999994
+  },
+  {
+    "claimId": "CLM-S12",
+    "expected": [
+      "R5"
+    ],
+    "seededError": "IMG-ECHO unit price 45000 (tariff 30000)",
+    "rules": [
+      "R5"
+    ],
+    "issues": [
+      {
+        "rule": "R5",
+        "message": "Unit price ₦45,000 for IMG-ECHO exceeds the tariff price of ₦30,000 in force on 2026-11-12 (Standard 2025-04).",
+        "fix": "Reduce the unit price for IMG-ECHO to at most ₦30,000."
+      }
+    ],
+    "ms": 4952.694583
+  },
+  {
+    "claimId": "CLM-S13",
+    "expected": [
+      "R3"
+    ],
+    "seededError": "PA validUntil 2026-11-01 (expired before date of service)",
+    "rules": [
+      "R3"
+    ],
+    "issues": [
+      {
+        "rule": "R3",
+        "message": "PA PA-S13-1311 is not valid on the date of service 2026-11-13 (valid 2026-11-13 to 2026-11-01).",
+        "fix": "Renew the prior authorisation or check the date of service."
+      }
+    ],
+    "ms": 1844.791666000001
+  },
+  {
+    "claimId": "CLM-S14",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 1113.3039169999975
+  },
+  {
+    "claimId": "CLM-S15",
+    "expected": [
+      "R4"
+    ],
+    "seededError": "viral load not covered (natural tariff exclusion)",
+    "rules": [
+      "R4"
+    ],
+    "issues": [
+      {
+        "rule": "R4",
+        "message": "HIV viral load (LAB-VIRAL-LOAD) is not covered under the Standard plan: Provided free under national HIV programme; not billable to HMO.",
+        "fix": "Remove this service from the claim; it is not billable to the HMO."
+      }
+    ],
+    "ms": 1316.7451669999973
+  },
+  {
+    "claimId": "CLM-S16",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2003.5382910000008
+  },
+  {
+    "claimId": "CLM-S17",
+    "expected": [
+      "R7"
+    ],
+    "seededError": "diagnoses []",
+    "rules": [
+      "R7"
+    ],
+    "issues": [
+      {
+        "rule": "R7",
+        "message": "No diagnosis is recorded on the claim.",
+        "fix": "Add the confirmed diagnosis code(s) for this encounter."
+      }
+    ],
+    "ms": 1.186875000003056
+  },
+  {
+    "claimId": "CLM-S18",
+    "expected": [
+      "R5"
+    ],
+    "seededError": "PROC-MYOMECTOMY unit price 450000 (tariff 400000)",
+    "rules": [
+      "R5"
+    ],
+    "issues": [
+      {
+        "rule": "R5",
+        "message": "Unit price ₦450,000 for PROC-MYOMECTOMY exceeds the tariff price of ₦400,000 in force on 2026-11-18 (Standard 2025-04).",
+        "fix": "Reduce the unit price for PROC-MYOMECTOMY to at most ₦400,000."
+      }
+    ],
+    "ms": 6344.317540999997
+  },
+  {
+    "claimId": "CLM-S19",
+    "expected": [
+      "R3"
+    ],
+    "seededError": "PA covers only CONS-SPEC (biopsy and histology not authorised)",
+    "rules": [
+      "R3"
+    ],
+    "issues": [
+      {
+        "rule": "R3",
+        "message": "PA PA-S19-1911 does not cover: PROC-BIOPSY, LAB-HISTOLOGY.",
+        "fix": "Request authorisation covering every PA-required service on the claim."
+      }
+    ],
+    "ms": 2539.3449580000015
+  },
+  {
+    "claimId": "CLM-S20",
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-XRAY-KNEE x1 — no plausible link to thyrotoxicosis",
+    "rules": [
+      "R8"
+    ],
+    "issues": [
+      {
+        "rule": "R8",
+        "message": "Knee X-ray (per knee) (IMG-XRAY-KNEE) may not be supported by the diagnoses: No plausible link to Thyrotoxicosis diagnosis",
+        "fix": "Review clinically — confirm the service is indicated for the diagnoses, or remove it.",
+        "review": true
+      }
+    ],
+    "ms": 1560.3713750000024
+  },
+  {
+    "claimId": "CLM-S21",
+    "expected": [
+      "R2"
+    ],
+    "seededError": "enrollee registered at FAC-LAG-0099, claim at FAC-LAG-0042",
+    "rules": [
+      "R2"
+    ],
+    "issues": [
+      {
+        "rule": "R2",
+        "message": "Enrollee is registered at facility FAC-LAG-0099, but the claim facility is \"FAC-LAG-0042\".",
+        "fix": "Submit the claim through the enrollee's registered facility, or correct the facility code."
+      }
+    ],
+    "ms": 2735.324166999999
+  },
+  {
+    "claimId": "CLM-S22",
+    "expected": [
+      "R6"
+    ],
+    "seededError": "dateOfService 2026-07-15 with submittedOn 2026-12-05 (>90 days; PA issued 2026-07-15 valid to 2026-08-14)",
+    "rules": [
+      "R6"
+    ],
+    "issues": [
+      {
+        "rule": "R6",
+        "message": "Claim submitted 2026-12-05, 143 days after the date of service 2026-07-15 (90-day deadline exceeded).",
+        "fix": "Submit claims within 90 days of the date of service, or seek a late-submission waiver."
+      }
+    ],
+    "ms": 1250.3879579999993
+  },
+  {
+    "claimId": "CLM-S23",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 1944.2977089999986
+  },
+  {
+    "claimId": "CLM-S24",
+    "expected": [
+      "R4"
+    ],
+    "seededError": "HSG not covered (natural tariff exclusion)",
+    "rules": [
+      "R4"
+    ],
+    "issues": [
+      {
+        "rule": "R4",
+        "message": "Hysterosalpingography (IMG-HSG) is not covered under the Standard plan: Infertility investigation excluded from Standard plan.",
+        "fix": "Remove this service from the claim; it is not billable to the HMO."
+      }
+    ],
+    "ms": 1164.0094170000011
+  },
+  {
+    "claimId": "CLM-S25",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2170.929624999997
+  },
+  {
+    "claimId": "CLM-S26",
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-CT-HEAD x1 (also added to PA) — no plausible link to typhoid fever",
+    "rules": [
+      "R8"
+    ],
+    "issues": [
+      {
+        "rule": "R8",
+        "message": "CT scan, brain (IMG-CT-HEAD) may not be supported by the diagnoses: No direct link between typhoid fever and CT scan of the brain",
+        "fix": "Review clinically — confirm the service is indicated for the diagnoses, or remove it.",
+        "review": true
+      }
+    ],
+    "ms": 3124.584333000006
+  },
+  {
+    "claimId": "CLM-S27",
+    "expected": [
+      "R7"
+    ],
+    "seededError": "diagnoses [\"H66\"] (non-billable 3-char code with children)",
+    "rules": [
+      "R7"
+    ],
+    "issues": [
+      {
+        "rule": "R7",
+        "message": "Diagnosis \"H66\" is not a billable WHO ICD-10 code.",
+        "fix": "Use the most specific billable code (a leaf code) for the confirmed diagnosis."
+      }
+    ],
+    "ms": 0.05779199999960838
+  },
+  {
+    "claimId": "CLM-S28",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2851.5332909999997
+  },
+  {
+    "claimId": "CLM-S29",
+    "expected": [],
+    "seededError": null,
+    "rules": [],
+    "issues": [],
+    "ms": 2140.2712079999983
+  },
+  {
+    "claimId": "CLM-S30",
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-ECHO x1 (also added to PA) — no plausible link to UTI",
+    "rules": [
+      "R8"
+    ],
+    "issues": [
+      {
+        "rule": "R8",
+        "message": "Malaria parasite (blood film / mRDT) (LAB-MP) may not be supported by the diagnoses: No link to urinary tract infection",
+        "fix": "Review clinically — confirm the service is indicated for the diagnoses, or remove it.",
+        "review": true
+      },
+      {
+        "rule": "R8",
+        "message": "Echocardiography (IMG-ECHO) may not be supported by the diagnoses: No plausible link to urinary tract infection",
+        "fix": "Review clinically — confirm the service is indicated for the diagnoses, or remove it.",
+        "review": true
+      }
+    ],
+    "ms": 2432.746041999999
+  }
+]

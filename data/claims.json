@@ -1,0 +1,965 @@
+[
+  {
+    "claimId": "CLM-S01",
+    "enrolleeId": "HMOA/001482/01",
+    "nin": "7000000000",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-01",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S01-0111",
+    "diagnoses": [
+      "I10"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-EUCR",
+        "qty": 1,
+        "unitPrice": 5000
+      },
+      {
+        "code": "LAB-LIPID",
+        "qty": 1,
+        "unitPrice": 6000
+      }
+    ],
+    "expected": [
+      "R1"
+    ],
+    "seededError": "NIN truncated to 10 digits"
+  },
+  {
+    "claimId": "CLM-S02",
+    "enrolleeId": "HMOA/002482/01",
+    "nin": "70001234567",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-02",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S02-0211",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-HBA1C",
+        "qty": 1,
+        "unitPrice": 7000
+      },
+      {
+        "code": "LAB-FBS",
+        "qty": 1,
+        "unitPrice": 1500
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S03",
+    "enrolleeId": "HMOA/003482/01",
+    "nin": "70002469134",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-03",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S03-0311",
+    "diagnoses": [
+      "D57.0"
+    ],
+    "items": [
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 4,
+        "unitPrice": 15000
+      },
+      {
+        "code": "LAB-FBC",
+        "qty": 1,
+        "unitPrice": 3500
+      },
+      {
+        "code": "DRUG-IVF",
+        "qty": 4,
+        "unitPrice": 4000
+      },
+      {
+        "code": "DRUG-ANALG-INJ",
+        "qty": 4,
+        "unitPrice": 3000
+      }
+    ],
+    "expected": [
+      "R4"
+    ],
+    "seededError": "prior ADM-BED-DAY usage 8 (8 + 4 claimed > annual limit 10)"
+  },
+  {
+    "claimId": "CLM-S04",
+    "enrolleeId": "HMOA/004482/01",
+    "nin": "70003703701",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-04",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S04-0411",
+    "diagnoses": [
+      "B50.9"
+    ],
+    "items": [
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 2,
+        "unitPrice": 15000
+      },
+      {
+        "code": "LAB-MP",
+        "qty": 1,
+        "unitPrice": 1500
+      },
+      {
+        "code": "DRUG-ARTESUNATE-INJ",
+        "qty": 3,
+        "unitPrice": 4500
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S05",
+    "enrolleeId": "HMOA/005482/01",
+    "nin": "70004938268",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-05",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S05-0511",
+    "diagnoses": [
+      "O14.1"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 3,
+        "unitPrice": 15000
+      },
+      {
+        "code": "LAB-URINALYSIS",
+        "qty": 1,
+        "unitPrice": 1500
+      },
+      {
+        "code": "IMG-USS-OBS",
+        "qty": 1,
+        "unitPrice": 9000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S06",
+    "enrolleeId": "HMOA/006482/01",
+    "nin": "70006172835",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-06",
+    "submittedOn": "2026-12-05",
+    "paCode": "",
+    "diagnoses": [
+      "K35.8"
+    ],
+    "items": [
+      {
+        "code": "IMG-USS-ABD",
+        "qty": 1,
+        "unitPrice": 10000
+      },
+      {
+        "code": "PROC-APPENDICECTOMY",
+        "qty": 1,
+        "unitPrice": 250000
+      },
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 2,
+        "unitPrice": 15000
+      }
+    ],
+    "expected": [
+      "R3"
+    ],
+    "seededError": "no PA code and no PA record for appendicectomy"
+  },
+  {
+    "claimId": "CLM-S07",
+    "enrolleeId": "HMOA/007482/01",
+    "nin": "70007407402",
+    "facilityCode": "",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-07",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S07-0711",
+    "diagnoses": [
+      "K40.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "PROC-HERNIORRHAPHY",
+        "qty": 1,
+        "unitPrice": 220000
+      }
+    ],
+    "expected": [
+      "R1"
+    ],
+    "seededError": "facility code empty"
+  },
+  {
+    "claimId": "CLM-S08",
+    "enrolleeId": "HMOA/008482/01",
+    "nin": "70008641969",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-08",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S08-0811",
+    "diagnoses": [
+      "N40"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-PSA",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "IMG-USS-PROSTATE",
+        "qty": 1,
+        "unitPrice": 10000
+      }
+    ],
+    "expected": [
+      "R2"
+    ],
+    "seededError": "coverEnd 2026-09-30 (service date after cover ended)"
+  },
+  {
+    "claimId": "CLM-S09",
+    "enrolleeId": "HMOA/009482/01",
+    "nin": "70009876536",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-09",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S09-0911",
+    "diagnoses": [
+      "H25.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "PROC-CATARACT",
+        "qty": 1,
+        "unitPrice": 180000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S10",
+    "enrolleeId": "HMOA/010482/01",
+    "nin": "70011111103",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-10",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S10-1011",
+    "diagnoses": [
+      "H40.1"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "DRUG-TIMOLOL",
+        "qty": 1,
+        "unitPrice": 3500
+      }
+    ],
+    "expected": [
+      "R6"
+    ],
+    "seededError": "identical earlier copy in claim-history.json (submittedOn 2026-11-28)"
+  },
+  {
+    "claimId": "CLM-S11",
+    "enrolleeId": "HMOA/011482/01",
+    "nin": "70012345670",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-11",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S11-1111",
+    "diagnoses": [
+      "M17.0"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "IMG-XRAY-KNEE",
+        "qty": 2,
+        "unitPrice": 7000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S12",
+    "enrolleeId": "HMOA/012482/01",
+    "nin": "70013580237",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-12",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S12-1211",
+    "diagnoses": [
+      "I11.0"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "IMG-ECHO",
+        "qty": 1,
+        "unitPrice": 45000
+      },
+      {
+        "code": "IMG-XRAY-CHEST",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-EUCR",
+        "qty": 1,
+        "unitPrice": 5000
+      }
+    ],
+    "expected": [
+      "R5"
+    ],
+    "seededError": "IMG-ECHO unit price 45000 (tariff 30000)"
+  },
+  {
+    "claimId": "CLM-S13",
+    "enrolleeId": "HMOA/013482/01",
+    "nin": "70014814804",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-13",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S13-1311",
+    "diagnoses": [
+      "I63.9",
+      "I10"
+    ],
+    "items": [
+      {
+        "code": "IMG-CT-HEAD",
+        "qty": 1,
+        "unitPrice": 80000
+      },
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 4,
+        "unitPrice": 15000
+      },
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      }
+    ],
+    "expected": [
+      "R3"
+    ],
+    "seededError": "PA validUntil 2026-11-01 (expired before date of service)"
+  },
+  {
+    "claimId": "CLM-S14",
+    "enrolleeId": "HMOA/014482/01",
+    "nin": "70016049371",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-14",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S14-1411",
+    "diagnoses": [
+      "J45.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "DRUG-NEB",
+        "qty": 2,
+        "unitPrice": 3000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S15",
+    "enrolleeId": "HMOA/015482/01",
+    "nin": "70017283938",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-15",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S15-1511",
+    "diagnoses": [
+      "B24"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-VIRAL-LOAD",
+        "qty": 1,
+        "unitPrice": 0
+      }
+    ],
+    "expected": [
+      "R4"
+    ],
+    "seededError": "viral load not covered (natural tariff exclusion)"
+  },
+  {
+    "claimId": "CLM-S16",
+    "enrolleeId": "HMOA/016482/01",
+    "nin": "70018518505",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-16",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S16-1611",
+    "diagnoses": [
+      "A15.0"
+    ],
+    "items": [
+      {
+        "code": "IMG-XRAY-CHEST",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-AFB",
+        "qty": 2,
+        "unitPrice": 2500
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S17",
+    "enrolleeId": "HMOA/017482/01",
+    "nin": "70019753072",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-17",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S17-1711",
+    "diagnoses": [],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-EUCR",
+        "qty": 1,
+        "unitPrice": 5000
+      },
+      {
+        "code": "IMG-USS-ABD",
+        "qty": 1,
+        "unitPrice": 10000
+      }
+    ],
+    "expected": [
+      "R7"
+    ],
+    "seededError": "diagnoses []"
+  },
+  {
+    "claimId": "CLM-S18",
+    "enrolleeId": "HMOA/018482/01",
+    "nin": "70020987639",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-18",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S18-1811",
+    "diagnoses": [
+      "D25.9"
+    ],
+    "items": [
+      {
+        "code": "IMG-USS-PELVIC",
+        "qty": 1,
+        "unitPrice": 9000
+      },
+      {
+        "code": "PROC-MYOMECTOMY",
+        "qty": 1,
+        "unitPrice": 450000
+      },
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 3,
+        "unitPrice": 15000
+      }
+    ],
+    "expected": [
+      "R5"
+    ],
+    "seededError": "PROC-MYOMECTOMY unit price 450000 (tariff 400000)"
+  },
+  {
+    "claimId": "CLM-S19",
+    "enrolleeId": "HMOA/019482/01",
+    "nin": "70022222206",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-19",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S19-1911",
+    "diagnoses": [
+      "C50.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "PROC-BIOPSY",
+        "qty": 1,
+        "unitPrice": 40000
+      },
+      {
+        "code": "LAB-HISTOLOGY",
+        "qty": 1,
+        "unitPrice": 20000
+      }
+    ],
+    "expected": [
+      "R3"
+    ],
+    "seededError": "PA covers only CONS-SPEC (biopsy and histology not authorised)"
+  },
+  {
+    "claimId": "CLM-S20",
+    "enrolleeId": "HMOA/020482/01",
+    "nin": "70023456773",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-20",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S20-2011",
+    "diagnoses": [
+      "E05.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-TFT",
+        "qty": 1,
+        "unitPrice": 15000
+      },
+      {
+        "code": "IMG-XRAY-KNEE",
+        "qty": 1,
+        "unitPrice": 7000
+      }
+    ],
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-XRAY-KNEE x1 — no plausible link to thyrotoxicosis"
+  },
+  {
+    "claimId": "CLM-S21",
+    "enrolleeId": "HMOA/021482/01",
+    "nin": "70024691340",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-21",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S21-2111",
+    "diagnoses": [
+      "K80.2"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "IMG-USS-ABD",
+        "qty": 1,
+        "unitPrice": 10000
+      }
+    ],
+    "expected": [
+      "R2"
+    ],
+    "seededError": "enrollee registered at FAC-LAG-0099, claim at FAC-LAG-0042"
+  },
+  {
+    "claimId": "CLM-S22",
+    "enrolleeId": "HMOA/022482/01",
+    "nin": "70025925907",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-07-15",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S22-2211",
+    "diagnoses": [
+      "G40.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "PROC-EEG",
+        "qty": 1,
+        "unitPrice": 35000
+      }
+    ],
+    "expected": [
+      "R6"
+    ],
+    "seededError": "dateOfService 2026-07-15 with submittedOn 2026-12-05 (>90 days; PA issued 2026-07-15 valid to 2026-08-14)"
+  },
+  {
+    "claimId": "CLM-S23",
+    "enrolleeId": "HMOA/023482/01",
+    "nin": "70027160474",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-23",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S23-2311",
+    "diagnoses": [
+      "S82.2"
+    ],
+    "items": [
+      {
+        "code": "IMG-XRAY-LEG",
+        "qty": 1,
+        "unitPrice": 7000
+      },
+      {
+        "code": "PROC-POP-CAST",
+        "qty": 1,
+        "unitPrice": 45000
+      },
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 1,
+        "unitPrice": 15000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S24",
+    "enrolleeId": "HMOA/024482/01",
+    "nin": "70028395041",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-24",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S24-2411",
+    "diagnoses": [
+      "N97.9"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "IMG-HSG",
+        "qty": 1,
+        "unitPrice": 35000
+      }
+    ],
+    "expected": [
+      "R4"
+    ],
+    "seededError": "HSG not covered (natural tariff exclusion)"
+  },
+  {
+    "claimId": "CLM-S25",
+    "enrolleeId": "HMOA/025482/01",
+    "nin": "70029629608",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-25",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S25-2511",
+    "diagnoses": [
+      "O21.1"
+    ],
+    "items": [
+      {
+        "code": "ADM-BED-DAY",
+        "qty": 2,
+        "unitPrice": 15000
+      },
+      {
+        "code": "DRUG-IVF",
+        "qty": 2,
+        "unitPrice": 4000
+      },
+      {
+        "code": "LAB-EUCR",
+        "qty": 1,
+        "unitPrice": 5000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S26",
+    "enrolleeId": "HMOA/026482/01",
+    "nin": "70030864175",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-01",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S26-0111",
+    "diagnoses": [
+      "A01.0"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "LAB-BLOOD-CULTURE",
+        "qty": 1,
+        "unitPrice": 9000
+      },
+      {
+        "code": "DRUG-CEFTRIAXONE",
+        "qty": 5,
+        "unitPrice": 4000
+      },
+      {
+        "code": "IMG-CT-HEAD",
+        "qty": 1,
+        "unitPrice": 80000
+      }
+    ],
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-CT-HEAD x1 (also added to PA) — no plausible link to typhoid fever"
+  },
+  {
+    "claimId": "CLM-S27",
+    "enrolleeId": "HMOA/027482/01",
+    "nin": "70032098742",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-02",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S27-0211",
+    "diagnoses": [
+      "H66"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      }
+    ],
+    "expected": [
+      "R7"
+    ],
+    "seededError": "diagnoses [\"H66\"] (non-billable 3-char code with children)"
+  },
+  {
+    "claimId": "CLM-S28",
+    "enrolleeId": "HMOA/028482/01",
+    "nin": "70033333309",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-03",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S28-0311",
+    "diagnoses": [
+      "C61"
+    ],
+    "items": [
+      {
+        "code": "LAB-PSA",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "PROC-BIOPSY",
+        "qty": 1,
+        "unitPrice": 40000
+      },
+      {
+        "code": "LAB-HISTOLOGY",
+        "qty": 1,
+        "unitPrice": 20000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S29",
+    "enrolleeId": "HMOA/029482/01",
+    "nin": "70034567876",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-04",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S29-0411",
+    "diagnoses": [
+      "D50.0"
+    ],
+    "items": [
+      {
+        "code": "LAB-FBC",
+        "qty": 1,
+        "unitPrice": 3500
+      },
+      {
+        "code": "LAB-FERRITIN",
+        "qty": 1,
+        "unitPrice": 9000
+      },
+      {
+        "code": "DRUG-IRON-INF",
+        "qty": 1,
+        "unitPrice": 45000
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  },
+  {
+    "claimId": "CLM-S30",
+    "enrolleeId": "HMOA/030482/01",
+    "nin": "70035802443",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-05",
+    "submittedOn": "2026-12-05",
+    "paCode": "PA-S30-0511",
+    "diagnoses": [
+      "N39.0"
+    ],
+    "items": [
+      {
+        "code": "LAB-MP",
+        "qty": 1,
+        "unitPrice": 1500
+      },
+      {
+        "code": "LAB-URINALYSIS",
+        "qty": 1,
+        "unitPrice": 1500
+      },
+      {
+        "code": "LAB-MCS-URINE",
+        "qty": 1,
+        "unitPrice": 5000
+      },
+      {
+        "code": "IMG-ECHO",
+        "qty": 1,
+        "unitPrice": 30000
+      }
+    ],
+    "expected": [
+      "R8"
+    ],
+    "seededError": "add IMG-ECHO x1 (also added to PA) — no plausible link to UTI"
+  }
+]

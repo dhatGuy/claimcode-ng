@@ -1,0 +1,14 @@
+{
+  "name": "claimcode-ng",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build-icd": "bun run scripts/build-icd.ts",
+    "build-index": "bun run scripts/build-index.ts",
+    "make-claims": "bun run scripts/make-claims.ts",
+    "eval-coding": "bun run scripts/eval-coding.ts",
+    "eval-validator": "bun run scripts/eval-validator.ts",
+    "start": "bun run server.ts"
+  }
+}

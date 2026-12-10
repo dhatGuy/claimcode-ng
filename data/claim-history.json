@@ -1,0 +1,29 @@
+[
+  {
+    "claimId": "CLM-S10-HIST",
+    "enrolleeId": "HMOA/010482/01",
+    "nin": "70011111103",
+    "facilityCode": "FAC-LAG-0042",
+    "hmo": "HMO-A",
+    "dateOfService": "2026-11-10",
+    "submittedOn": "2026-11-28",
+    "paCode": "PA-S10-1011",
+    "diagnoses": [
+      "H40.1"
+    ],
+    "items": [
+      {
+        "code": "CONS-SPEC",
+        "qty": 1,
+        "unitPrice": 8000
+      },
+      {
+        "code": "DRUG-TIMOLOL",
+        "qty": 1,
+        "unitPrice": 3500
+      }
+    ],
+    "expected": [],
+    "seededError": null
+  }
+]

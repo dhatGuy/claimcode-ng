@@ -1,0 +1,273 @@
+[
+  {
+    "paCode": "PA-S01-0111",
+    "enrolleeId": "HMOA/001482/01",
+    "issuedOn": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S02-0211",
+    "enrolleeId": "HMOA/002482/01",
+    "issuedOn": "2026-11-02",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S03-0311",
+    "enrolleeId": "HMOA/003482/01",
+    "issuedOn": "2026-11-03",
+    "validUntil": "2026-12-31",
+    "services": [
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S04-0411",
+    "enrolleeId": "HMOA/004482/01",
+    "issuedOn": "2026-11-04",
+    "validUntil": "2026-12-31",
+    "services": [
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S05-0511",
+    "enrolleeId": "HMOA/005482/01",
+    "issuedOn": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S07-0711",
+    "enrolleeId": "HMOA/007482/01",
+    "issuedOn": "2026-11-07",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "PROC-HERNIORRHAPHY"
+    ]
+  },
+  {
+    "paCode": "PA-S08-0811",
+    "enrolleeId": "HMOA/008482/01",
+    "issuedOn": "2026-11-08",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S09-0911",
+    "enrolleeId": "HMOA/009482/01",
+    "issuedOn": "2026-11-09",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "PROC-CATARACT"
+    ]
+  },
+  {
+    "paCode": "PA-S10-1011",
+    "enrolleeId": "HMOA/010482/01",
+    "issuedOn": "2026-11-10",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S11-1111",
+    "enrolleeId": "HMOA/011482/01",
+    "issuedOn": "2026-11-11",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S12-1211",
+    "enrolleeId": "HMOA/012482/01",
+    "issuedOn": "2026-11-12",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "IMG-ECHO"
+    ]
+  },
+  {
+    "paCode": "PA-S13-1311",
+    "enrolleeId": "HMOA/013482/01",
+    "issuedOn": "2026-11-13",
+    "validUntil": "2026-11-01",
+    "services": [
+      "IMG-CT-HEAD",
+      "ADM-BED-DAY",
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S14-1411",
+    "enrolleeId": "HMOA/014482/01",
+    "issuedOn": "2026-11-14",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S15-1511",
+    "enrolleeId": "HMOA/015482/01",
+    "issuedOn": "2026-11-15",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S16-1611",
+    "enrolleeId": "HMOA/016482/01",
+    "issuedOn": "2026-11-16",
+    "validUntil": "2026-12-31",
+    "services": []
+  },
+  {
+    "paCode": "PA-S17-1711",
+    "enrolleeId": "HMOA/017482/01",
+    "issuedOn": "2026-11-17",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S18-1811",
+    "enrolleeId": "HMOA/018482/01",
+    "issuedOn": "2026-11-18",
+    "validUntil": "2026-12-31",
+    "services": [
+      "PROC-MYOMECTOMY",
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S19-1911",
+    "enrolleeId": "HMOA/019482/01",
+    "issuedOn": "2026-11-19",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S20-2011",
+    "enrolleeId": "HMOA/020482/01",
+    "issuedOn": "2026-11-20",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S21-2111",
+    "enrolleeId": "HMOA/021482/01",
+    "issuedOn": "2026-11-21",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S22-2211",
+    "enrolleeId": "HMOA/022482/01",
+    "issuedOn": "2026-07-15",
+    "validUntil": "2026-08-14",
+    "services": [
+      "CONS-SPEC",
+      "PROC-EEG"
+    ]
+  },
+  {
+    "paCode": "PA-S23-2311",
+    "enrolleeId": "HMOA/023482/01",
+    "issuedOn": "2026-11-23",
+    "validUntil": "2026-12-31",
+    "services": [
+      "PROC-POP-CAST",
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S24-2411",
+    "enrolleeId": "HMOA/024482/01",
+    "issuedOn": "2026-11-24",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "IMG-HSG"
+    ]
+  },
+  {
+    "paCode": "PA-S25-2511",
+    "enrolleeId": "HMOA/025482/01",
+    "issuedOn": "2026-11-25",
+    "validUntil": "2026-12-31",
+    "services": [
+      "ADM-BED-DAY"
+    ]
+  },
+  {
+    "paCode": "PA-S26-0111",
+    "enrolleeId": "HMOA/026482/01",
+    "issuedOn": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC",
+      "IMG-CT-HEAD"
+    ]
+  },
+  {
+    "paCode": "PA-S27-0211",
+    "enrolleeId": "HMOA/027482/01",
+    "issuedOn": "2026-11-02",
+    "validUntil": "2026-12-31",
+    "services": [
+      "CONS-SPEC"
+    ]
+  },
+  {
+    "paCode": "PA-S28-0311",
+    "enrolleeId": "HMOA/028482/01",
+    "issuedOn": "2026-11-03",
+    "validUntil": "2026-12-31",
+    "services": [
+      "PROC-BIOPSY",
+      "LAB-HISTOLOGY"
+    ]
+  },
+  {
+    "paCode": "PA-S29-0411",
+    "enrolleeId": "HMOA/029482/01",
+    "issuedOn": "2026-11-04",
+    "validUntil": "2026-12-31",
+    "services": [
+      "DRUG-IRON-INF"
+    ]
+  },
+  {
+    "paCode": "PA-S30-0511",
+    "enrolleeId": "HMOA/030482/01",
+    "issuedOn": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "services": [
+      "IMG-ECHO"
+    ]
+  }
+]

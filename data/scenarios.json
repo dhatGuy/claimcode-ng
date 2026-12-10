@@ -1,0 +1,212 @@
+[
+  {
+    "id": "S01",
+    "specialty": "Cardiology",
+    "note": "45yr M, known HTN x 6yrs on amlodipine 10mg daily. Referred from PHC for poorly controlled BP. c/o occasional headaches. BP 170/100 on 2 readings. No chest pain, no SOB, no focal deficit. E/U/Cr and lipid profile requested. Imp: essential hypertension, poorly controlled. Plan: add losartan, review 2/52.",
+    "reference": ["I10"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-EUCR", "qty": 1 }, { "code": "LAB-LIPID", "qty": 1 }]
+  },
+  {
+    "id": "S02",
+    "specialty": "Endocrinology",
+    "note": "58yr F, T2DM x 8yrs on metformin 1g bd, also hypertensive on amlodipine. FBS today 11.2mmol/L. No polyneuropathy, fundoscopy normal, urine protein neg. Assessment: type 2 DM, no complications, suboptimal control; HTN controlled. Plan: HbA1c, add glimepiride.",
+    "reference": ["E11.9", "I10"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-HBA1C", "qty": 1 }, { "code": "LAB-FBS", "qty": 1 }]
+  },
+  {
+    "id": "S03",
+    "specialty": "Haematology",
+    "note": "24yr M, known HbSS. Presented with generalised bone pains x 2/7 not relieved by oral analgesics. Afebrile, mildly pale, anicteric. PCV 21%. Dx: sickle cell anaemia in vaso-occlusive (bone pain) crisis. Admitted for IV fluids and parenteral analgesia.",
+    "reference": ["D57.0"],
+    "services": [{ "code": "ADM-BED-DAY", "qty": 4 }, { "code": "LAB-FBC", "qty": 1 }, { "code": "DRUG-IVF", "qty": 4 }, { "code": "DRUG-ANALG-INJ", "qty": 4 }]
+  },
+  {
+    "id": "S04",
+    "specialty": "Paediatrics",
+    "note": "6yr old girl, fever x 3/7, vomiting everything, unable to take oral drugs. mRDT positive, MP +++ (P. falciparum). No convulsions, conscious, PCV 30%. Dx: falciparum malaria with persistent vomiting. Plan: admit, IV artesunate then switch to ACT.",
+    "reference": ["B50.9"],
+    "services": [{ "code": "ADM-BED-DAY", "qty": 2 }, { "code": "LAB-MP", "qty": 1 }, { "code": "DRUG-ARTESUNATE-INJ", "qty": 3 }]
+  },
+  {
+    "id": "S05",
+    "specialty": "Obstetrics",
+    "note": "32yr G2P1+0 at 34/40. Referred with BP 160/110, urine protein 2+, frontal headache and blurring of vision. Dx: severe pre-eclampsia. Plan: admit, MgSO4, antihypertensives, obstetric USS for fetal wellbeing, plan delivery.",
+    "reference": ["O14.1"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "ADM-BED-DAY", "qty": 3 }, { "code": "LAB-URINALYSIS", "qty": 1 }, { "code": "IMG-USS-OBS", "qty": 1 }]
+  },
+  {
+    "id": "S06",
+    "specialty": "General Surgery",
+    "note": "19yr M, periumbilical pain shifting to RIF x 1/7, anorexia, vomiting. Tender RIF with rebound. WBC 14.2. Abd USS: non-compressible appendix, no collection. Dx: acute appendicitis. Had open appendicectomy; findings inflamed appendix, not perforated.",
+    "reference": ["K35.8"],
+    "services": [{ "code": "IMG-USS-ABD", "qty": 1 }, { "code": "PROC-APPENDICECTOMY", "qty": 1 }, { "code": "ADM-BED-DAY", "qty": 2 }]
+  },
+  {
+    "id": "S07",
+    "specialty": "General Surgery",
+    "note": "50yr M, right groin swelling x 1yr, reducible, increases on coughing. No vomiting, no pain. O/E reducible R inguinal hernia, no features of obstruction. Booked for elective herniorrhaphy.",
+    "reference": ["K40.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "PROC-HERNIORRHAPHY", "qty": 1 }]
+  },
+  {
+    "id": "S08",
+    "specialty": "Urology",
+    "note": "68yr M, LUTS x 2yrs: nocturia x4, poor stream, hesitancy. DRE: smooth, firm, enlarged prostate, no nodules. PSA 3.1ng/ml. Dx: BPH. Plan: prostate USS, start tamsulosin.",
+    "reference": ["N40"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-PSA", "qty": 1 }, { "code": "IMG-USS-PROSTATE", "qty": 1 }]
+  },
+  {
+    "id": "S09",
+    "specialty": "Ophthalmology",
+    "note": "72yr F, gradual painless blurring of vision both eyes x 2yrs, worse in R eye. VA R 6/60, L 6/18. Dense mature lens opacity R. Dx: age-related (senile) cataract. Plan: SICS R eye.",
+    "reference": ["H25.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "PROC-CATARACT", "qty": 1 }]
+  },
+  {
+    "id": "S10",
+    "specialty": "Ophthalmology",
+    "note": "60yr M, routine review. IOP R 28 L 26 mmHg, open angles on gonioscopy, CDR 0.7 both eyes. Dx: primary open angle glaucoma. Continue timolol, add latanoprost.",
+    "reference": ["H40.1"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "DRUG-TIMOLOL", "qty": 1 }]
+  },
+  {
+    "id": "S11",
+    "specialty": "Orthopaedics",
+    "note": "55yr F, bilateral knee pain x 3yrs, worse on walking and climbing stairs, morning stiffness <30 mins. Crepitus both knees. X-ray: joint space narrowing and osteophytes both knees. Dx: bilateral primary knee osteoarthritis.",
+    "reference": ["M17.0"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "IMG-XRAY-KNEE", "qty": 2 }]
+  },
+  {
+    "id": "S12",
+    "specialty": "Cardiology",
+    "note": "63yr M, known hypertensive, poor drug compliance. Progressive SOB x 2/12, orthopnoea, PND, bilateral leg swelling. Raised JVP, bibasal crepitations. Echo: concentric LVH, EF 35%. CXR cardiomegaly. Dx: hypertensive heart disease with congestive cardiac failure.",
+    "reference": ["I11.0"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "IMG-ECHO", "qty": 1 }, { "code": "IMG-XRAY-CHEST", "qty": 1 }, { "code": "LAB-EUCR", "qty": 1 }]
+  },
+  {
+    "id": "S13",
+    "specialty": "Neurology",
+    "note": "70yr F, known HTN. Sudden onset R-sided weakness and slurred speech this morning. GCS 14, R hemiparesis power 2/5. CT brain: L MCA territory infarct, no haemorrhage. Dx: ischaemic stroke; background hypertension.",
+    "reference": ["I63.9", "I10"],
+    "services": [{ "code": "IMG-CT-HEAD", "qty": 1 }, { "code": "ADM-BED-DAY", "qty": 4 }, { "code": "CONS-SPEC", "qty": 1 }]
+  },
+  {
+    "id": "S14",
+    "specialty": "Respiratory",
+    "note": "28yr M, known asthmatic. Acute exacerbation after dust exposure: wheeze, chest tightness. Able to talk in sentences, SpO2 95%. Nebulised salbutamol x2 with good response. Dx: asthma exacerbation (moderate). Step up inhaled steroid.",
+    "reference": ["J45.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "DRUG-NEB", "qty": 2 }]
+  },
+  {
+    "id": "S15",
+    "specialty": "Infectious Diseases",
+    "note": "35yr F, RVS positive since 2021, on TLD, adherent. Clinically well, no OIs. Referred for routine viral load and CD4. Dx: HIV disease on ART, stable.",
+    "reference": ["B24"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-VIRAL-LOAD", "qty": 1 }]
+  },
+  {
+    "id": "S16",
+    "specialty": "Respiratory",
+    "note": "40yr M, cough >3/52, night sweats, weight loss. Sputum AFB smear positive x2. CXR: R upper zone cavitation. Dx: pulmonary tuberculosis, smear positive. Start RHZE, notify DOTS.",
+    "reference": ["A15.0"],
+    "services": [{ "code": "IMG-XRAY-CHEST", "qty": 1 }, { "code": "LAB-AFB", "qty": 2 }]
+  },
+  {
+    "id": "S17",
+    "specialty": "Nephrology",
+    "note": "52yr M, known HTN, referred with raised creatinine 4.2mg/dl, urea 98. Bilaterally small kidneys on USS. No uraemic symptoms yet. Dx: chronic kidney disease. Plan: conservative management, nephrology follow-up.",
+    "reference": ["N18.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-EUCR", "qty": 1 }, { "code": "IMG-USS-ABD", "qty": 1 }]
+  },
+  {
+    "id": "S18",
+    "specialty": "Gynaecology",
+    "note": "38yr P0, heavy menstrual bleeding x 2yrs, abdominal swelling. Bulky irregular uterus ~20/40 size. Pelvic USS: multiple intramural uterine fibroids. Dx: uterine leiomyomata. Booked for abdominal myomectomy.",
+    "reference": ["D25.9"],
+    "services": [{ "code": "IMG-USS-PELVIC", "qty": 1 }, { "code": "PROC-MYOMECTOMY", "qty": 1 }, { "code": "ADM-BED-DAY", "qty": 3 }]
+  },
+  {
+    "id": "S19",
+    "specialty": "Surgical Oncology",
+    "note": "46yr F, L breast lump x 6/12, 4cm, hard, fixed to skin. Trucut biopsy: invasive ductal carcinoma. Dx: carcinoma of the left breast. For staging workup.",
+    "reference": ["C50.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "PROC-BIOPSY", "qty": 1 }, { "code": "LAB-HISTOLOGY", "qty": 1 }]
+  },
+  {
+    "id": "S20",
+    "specialty": "Endocrinology",
+    "note": "33yr F, palpitations, weight loss despite good appetite, heat intolerance x 4/12. Fine tremor, PR 112. FT4 raised, TSH suppressed. Dx: thyrotoxicosis. Start carbimazole and propranolol.",
+    "reference": ["E05.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-TFT", "qty": 1 }]
+  },
+  {
+    "id": "S21",
+    "specialty": "General Surgery",
+    "note": "44yr F, recurrent RUQ pain after fatty meals x 6/12. Not febrile, Murphy's sign negative. Abd USS: multiple gallstones, normal GB wall, no pericholecystic fluid. Dx: symptomatic cholelithiasis without cholecystitis.",
+    "reference": ["K80.2"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "IMG-USS-ABD", "qty": 1 }]
+  },
+  {
+    "id": "S22",
+    "specialty": "Neurology",
+    "note": "17yr M, recurrent generalised tonic-clonic seizures since age 12, on carbamazepine, last seizure 2/52 ago. Neuro exam normal. Dx: epilepsy. Plan: EEG, optimise dose.",
+    "reference": ["G40.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "PROC-EEG", "qty": 1 }]
+  },
+  {
+    "id": "S23",
+    "specialty": "Orthopaedics",
+    "note": "29yr M, okada (motorcycle) passenger, RTA this morning. Pain and deformity R leg. No wound. X-ray: closed midshaft fracture of R tibia. Dx: closed fracture tibial shaft. Manipulation and POP above-knee cast.",
+    "reference": ["S82.2"],
+    "services": [{ "code": "IMG-XRAY-LEG", "qty": 1 }, { "code": "PROC-POP-CAST", "qty": 1 }, { "code": "ADM-BED-DAY", "qty": 1 }]
+  },
+  {
+    "id": "S24",
+    "specialty": "Gynaecology",
+    "note": "34yr F, inability to conceive x 4yrs despite regular unprotected intercourse. Regular cycles. Partner SFA normal. Day 21 progesterone ovulatory. Plan HSG. Dx: primary infertility, cause not yet established.",
+    "reference": ["N97.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "IMG-HSG", "qty": 1 }]
+  },
+  {
+    "id": "S25",
+    "specialty": "Obstetrics",
+    "note": "31yr G1P0 at 10/40. Persistent vomiting x 1/52, unable to retain feeds, dehydrated, urine ketones 3+, K 3.1. Dx: hyperemesis gravidarum with dehydration and hypokalaemia. Admit for IV fluids and antiemetics.",
+    "reference": ["O21.1"],
+    "services": [{ "code": "ADM-BED-DAY", "qty": 2 }, { "code": "DRUG-IVF", "qty": 2 }, { "code": "LAB-EUCR", "qty": 1 }]
+  },
+  {
+    "id": "S26",
+    "specialty": "Internal Medicine",
+    "note": "25yr M, fever x 10/7, headache, abdominal pain, constipation. Relative bradycardia. Blood culture: Salmonella typhi isolated, sensitive to ceftriaxone. Dx: typhoid fever. IV ceftriaxone.",
+    "reference": ["A01.0"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }, { "code": "LAB-BLOOD-CULTURE", "qty": 1 }, { "code": "DRUG-CEFTRIAXONE", "qty": 5 }]
+  },
+  {
+    "id": "S27",
+    "specialty": "ENT",
+    "note": "8yr old boy, R ear pain and fever x 2/7 after catarrh. R TM bulging and hyperaemic, no discharge. Dx: otitis media, right. Oral amoxicillin and analgesia.",
+    "reference": ["H66.9"],
+    "services": [{ "code": "CONS-SPEC", "qty": 1 }]
+  },
+  {
+    "id": "S28",
+    "specialty": "Urology",
+    "note": "65yr M, LUTS, weight loss, low back pain. PSA 85ng/ml, hard nodular prostate on DRE. TRUS biopsy: adenocarcinoma of prostate, Gleason 4+4. Dx: carcinoma of the prostate.",
+    "reference": ["C61"],
+    "services": [{ "code": "LAB-PSA", "qty": 1 }, { "code": "PROC-BIOPSY", "qty": 1 }, { "code": "LAB-HISTOLOGY", "qty": 1 }]
+  },
+  {
+    "id": "S29",
+    "specialty": "Haematology",
+    "note": "27yr F, easy fatigability, menorrhagia x 1yr. Pale. Hb 7.8g/dl, MCV 64, ferritin 6. Dx: iron deficiency anaemia secondary to chronic blood loss (menorrhagia). Plan: IV iron, gynae review.",
+    "reference": ["D50.0"],
+    "services": [{ "code": "LAB-FBC", "qty": 1 }, { "code": "LAB-FERRITIN", "qty": 1 }, { "code": "DRUG-IRON-INF", "qty": 1 }]
+  },
+  {
+    "id": "S30",
+    "specialty": "Internal Medicine",
+    "note": "36yr M, fever and dysuria x 3/7, suprapubic discomfort. ?malaria initially but mRDT negative and blood film negative for MP. Urinalysis: nitrite +, leucocytes ++. Dx: urinary tract infection; malaria excluded. Start ciprofloxacin, urine MCS sent.",
+    "reference": ["N39.0"],
+    "services": [{ "code": "LAB-MP", "qty": 1 }, { "code": "LAB-URINALYSIS", "qty": 1 }, { "code": "LAB-MCS-URINE", "qty": 1 }]
+  }
+]

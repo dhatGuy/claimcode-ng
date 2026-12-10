@@ -1,0 +1,274 @@
+[
+  {
+    "enrolleeId": "HMOA/001482/01",
+    "nin": "70000000000",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/002482/01",
+    "nin": "70001234567",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/003482/01",
+    "nin": "70002469134",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {
+      "ADM-BED-DAY": 8
+    }
+  },
+  {
+    "enrolleeId": "HMOA/004482/01",
+    "nin": "70003703701",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/005482/01",
+    "nin": "70004938268",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/006482/01",
+    "nin": "70006172835",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/007482/01",
+    "nin": "70007407402",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/008482/01",
+    "nin": "70008641969",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-09-30",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/009482/01",
+    "nin": "70009876536",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/010482/01",
+    "nin": "70011111103",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/011482/01",
+    "nin": "70012345670",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/012482/01",
+    "nin": "70013580237",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/013482/01",
+    "nin": "70014814804",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/014482/01",
+    "nin": "70016049371",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/015482/01",
+    "nin": "70017283938",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/016482/01",
+    "nin": "70018518505",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/017482/01",
+    "nin": "70019753072",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/018482/01",
+    "nin": "70020987639",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/019482/01",
+    "nin": "70022222206",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/020482/01",
+    "nin": "70023456773",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/021482/01",
+    "nin": "70024691340",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0099",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/022482/01",
+    "nin": "70025925907",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/023482/01",
+    "nin": "70027160474",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/024482/01",
+    "nin": "70028395041",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/025482/01",
+    "nin": "70029629608",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/026482/01",
+    "nin": "70030864175",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/027482/01",
+    "nin": "70032098742",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/028482/01",
+    "nin": "70033333309",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/029482/01",
+    "nin": "70034567876",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  },
+  {
+    "enrolleeId": "HMOA/030482/01",
+    "nin": "70035802443",
+    "plan": "Standard",
+    "facilityCode": "FAC-LAG-0042",
+    "coverStart": "2026-01-01",
+    "coverEnd": "2026-12-31",
+    "usage": {}
+  }
+]

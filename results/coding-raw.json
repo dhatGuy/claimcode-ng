@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "S01",
+    "specialty": "Cardiology",
+    "reference": [
+      "I10"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "evidence": "Imp: essential hypertension, poorly controlled",
+          "valid": true
+        }
+      ],
+      "seconds": 1.202995708
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Essential hypertension, poorly controlled",
+          "evidence": "Imp: essential hypertension, poorly controlled. BP 170/100 on 2 readings.",
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "reason": "Essential (primary) hypertension",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.3269941659999995
+    }
+  },
+  {
+    "id": "S02",
+    "specialty": "Endocrinology",
+    "reference": [
+      "E11.9",
+      "I10"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "E11.9",
+          "title": "Type 2 diabetes mellitus without complications",
+          "evidence": "type 2 DM, no complications",
+          "valid": true
+        },
+        {
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "evidence": "HTN controlled",
+          "valid": true
+        }
+      ],
+      "seconds": 2.499721125
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Type 2 diabetes mellitus",
+          "evidence": "T2DM x 8yrs, FBS today 11.2mmol/L, type 2 DM, no complications, suboptimal control",
+          "code": "E11.9",
+          "title": "Type 2 diabetes mellitus without complications",
+          "reason": "Type 2 diabetes mellitus without complications",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Essential hypertension",
+          "evidence": "also hypertensive on amlodipine, HTN controlled",
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "reason": "Patient is diagnosed with essential hypertension",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 5.090975834
+    }
+  },
+  {
+    "id": "S03",
+    "specialty": "Haematology",
+    "reference": [
+      "D57.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "D57.0",
+          "title": "Sickle-cell anaemia with crisis",
+          "evidence": "sickle cell anaemia in vaso-occlusive (bone pain) crisis",
+          "valid": true
+        }
+      ],
+      "seconds": 0.9405849579999994
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Sickle cell anaemia in vaso-occlusive crisis",
+          "evidence": "Dx: sickle cell anaemia in vaso-occlusive (bone pain) crisis",
+          "code": "D57.0",
+          "title": "Sickle-cell anaemia with crisis",
+          "reason": "Sickle-cell anaemia with crisis matches the diagnosis",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Anaemia",
+          "evidence": "mildly pale, PCV 21%",
+          "code": "D64.9",
+          "title": "Anaemia, unspecified",
+          "reason": "Sickle cell anaemia is a hereditary condition causing anaemia, but the provided candidates do not include a specific code for sickle cell anaemia. D64.9 Anaemia, unspecified is the closest match as it encompasses other types of anaemia not specifically listed, including hereditary conditions like sickle cell anaemia.",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Bone pain",
+          "evidence": "generalised bone pains x 2/7",
+          "code": "R52.0",
+          "title": "Acute pain",
+          "reason": "Generalized bone pain due to sickle cell crisis, not specific to a particular location or condition",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 6.183009082999999
+    }
+  },
+  {
+    "id": "S04",
+    "specialty": "Paediatrics",
+    "reference": [
+      "B50.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "B50.0",
+          "title": "Plasmodium falciparum malaria with complication",
+          "evidence": "mRDT positive, MP +++ (P. falciparum), vomiting everything",
+          "valid": true
+        }
+      ],
+      "seconds": 4.542129667000001
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "falciparum malaria",
+          "evidence": "mRDT positive, MP +++ (P. falciparum), Dx: falciparum malaria",
+          "code": "B50.8",
+          "title": "Other severe and complicated Plasmodium falciparum malaria",
+          "reason": "Severe and complicated Plasmodium falciparum malaria due to persistent vomiting",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "persistent vomiting",
+          "evidence": "vomiting everything, Dx: falciparum malaria with persistent vomiting",
+          "code": "R11",
+          "title": "Nausea and vomiting",
+          "reason": "Code R11 is the most appropriate choice for persistent vomiting as it directly corresponds to nausea and vomiting, which is a symptom presented in the clinical note.",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "fever",
+          "evidence": "fever x 3/7",
+          "code": "R50.9",
+          "title": "Fever, unspecified",
+          "reason": "Fever is present but not specifically attributed to any other condition listed in the candidate codes, and the primary diagnosis is falciparum malaria, not directly listed among the options.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 6.166715208999998
+    }
+  },
+  {
+    "id": "S05",
+    "specialty": "Obstetrics",
+    "reference": [
+      "O14.1"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "O14.1",
+          "title": "Severe pre-eclampsia",
+          "evidence": "Dx: severe pre-eclampsia",
+          "valid": true
+        }
+      ],
+      "seconds": 0.8509929160000029
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "severe pre-eclampsia",
+          "evidence": "Dx: severe pre-eclampsia",
+          "code": "O14.1",
+          "title": "Severe pre-eclampsia",
+          "reason": "Severe pre-eclampsia diagnosis",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "essential hypertension",
+          "evidence": "BP 160/110",
+          "code": "O10.0",
+          "title": "Pre-existing essential hypertension complicating pregnancy, childbirth and the puerperium",
+          "reason": "Pre-existing essential hypertension complicating pregnancy",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "proteinuria",
+          "evidence": "urine protein 2+",
+          "code": "R80",
+          "title": "Isolated proteinuria",
+          "reason": "Proteinuria is mentioned in the clinical note without any specification of morphological lesion, which aligns with the description of isolated proteinuria in ICD-10.",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "frontal headache",
+          "evidence": "frontal headache",
+          "code": "R51",
+          "title": "Headache",
+          "reason": "Headache, no further specification",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "blurring of vision",
+          "evidence": "blurring of vision",
+          "code": "H53.9",
+          "title": "Visual disturbance, unspecified",
+          "reason": "Blurring of vision is a visual disturbance, but the specific type is not specified, so the most fitting code is visual disturbance, unspecified.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 9.394708708000001
+    }
+  },
+  {
+    "id": "S06",
+    "specialty": "General Surgery",
+    "reference": [
+      "K35.8"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "K35.0",
+          "title": "Acute appendicitis",
+          "evidence": "Dx: acute appendicitis",
+          "valid": false
+        }
+      ],
+      "seconds": 1.6589542499999952
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "acute appendicitis",
+          "evidence": "Dx: acute appendicitis",
+          "code": "K35.3",
+          "title": "Acute appendicitis with localized peritonitis",
+          "reason": "Acute appendicitis with localized peritonitis is indicated by rebound tenderness in the right iliac fossa (RIF) without generalized peritonitis or perforation.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.9519866249999978
+    }
+  },
+  {
+    "id": "S07",
+    "specialty": "General Surgery",
+    "reference": [
+      "K40.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "K40.1",
+          "title": "Inguinal hernia, unilateral, without obstruction or gangrene, right side",
+          "evidence": "reducible R inguinal hernia",
+          "valid": true
+        }
+      ],
+      "seconds": 1.8719344589999964
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Inguinal hernia, right, reducible, without obstruction",
+          "evidence": "reducible R inguinal hernia, no features of obstruction",
+          "code": "K40.9",
+          "title": "Unilateral or unspecified inguinal hernia, without obstruction or gangrene",
+          "reason": "Unilateral or unspecified inguinal hernia, without obstruction or gangrene matches the condition described",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.560171332999998
+    }
+  },
+  {
+    "id": "S08",
+    "specialty": "Urology",
+    "reference": [
+      "N40"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "N40.1",
+          "title": "Benign prostatic hyperplasia",
+          "evidence": "Dx: BPH",
+          "valid": false
+        }
+      ],
+      "seconds": 1.085906624999996
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Hyperplasia of prostate",
+          "evidence": "Dx: BPH",
+          "code": "N40",
+          "title": "Hyperplasia of prostate",
+          "reason": "Direct match for Hyperplasia of prostate, also known as Benign Prostatic Hyperplasia (BPH)",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.3229552499999992
+    }
+  },
+  {
+    "id": "S09",
+    "specialty": "Ophthalmology",
+    "reference": [
+      "H25.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "H25.9",
+          "title": "Unspecified cataract",
+          "evidence": "Dx: age-related (senile) cataract",
+          "valid": true
+        }
+      ],
+      "seconds": 2.6525019170000013
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "age-related (senile) cataract of right eye",
+          "evidence": "Dense mature lens opacity R, age-related (senile) cataract",
+          "code": "H25.9",
+          "title": "Senile cataract, unspecified",
+          "reason": "Age-related (senile) cataract, unspecified type",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "age-related (senile) cataract of left eye",
+          "evidence": "gradual painless blurring of vision both eyes",
+          "code": "H25.9",
+          "title": "Senile cataract, unspecified",
+          "reason": "Age-related (senile) cataract of left eye, type unspecified",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 4.936247541999998
+    }
+  },
+  {
+    "id": "S10",
+    "specialty": "Ophthalmology",
+    "reference": [
+      "H40.1"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "H40.1",
+          "title": "Primary open-angle glaucoma",
+          "evidence": "Dx: primary open angle glaucoma",
+          "valid": true
+        }
+      ],
+      "seconds": 1.2431025840000003
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "primary open angle glaucoma",
+          "evidence": "Dx: primary open angle glaucoma",
+          "code": "H40.1",
+          "title": "Primary open-angle glaucoma",
+          "reason": "Diagnosis of primary open-angle glaucoma",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.4493956249999975
+    }
+  },
+  {
+    "id": "S11",
+    "specialty": "Orthopaedics",
+    "reference": [
+      "M17.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "M17.1",
+          "title": "Unilateral primary osteoarthritis of knee",
+          "evidence": "bilateral primary knee osteoarthritis",
+          "valid": true
+        }
+      ],
+      "seconds": 3.0770764999999956
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "bilateral primary osteoarthritis of knee joint",
+          "evidence": "bilateral knee pain x 3yrs, ... Dx: bilateral primary knee osteoarthritis",
+          "code": "M17.0",
+          "title": "Primary gonarthrosis, bilateral",
+          "reason": "Bilateral primary knee osteoarthritis matches primary gonarthrosis, bilateral",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.9261331659999996
+    }
+  },
+  {
+    "id": "S12",
+    "specialty": "Cardiology",
+    "reference": [
+      "I11.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "I11.0",
+          "title": "Hypertensive heart disease with congestive heart failure",
+          "evidence": "Dx: hypertensive heart disease with congestive cardiac failure",
+          "valid": true
+        }
+      ],
+      "seconds": 0.9841687079999974
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Hypertensive heart disease with congestive cardiac failure",
+          "evidence": "Dx: hypertensive heart disease with congestive cardiac failure",
+          "code": "I11.0",
+          "title": "Hypertensive heart disease with (congestive) heart failure",
+          "reason": "Direct match for hypertensive heart disease with congestive cardiac failure",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Essential hypertension",
+          "evidence": "known hypertensive",
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "reason": "Patient has essential hypertension",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Left ventricular hypertrophy, concentric",
+          "evidence": "Echo: concentric LVH",
+          "code": "I11.0",
+          "title": "Hypertensive heart disease with (congestive) heart failure",
+          "reason": "Hypertensive heart disease with congestive heart failure, includes left ventricular hypertrophy",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Cardiomegaly",
+          "evidence": "CXR cardiomegaly",
+          "code": "I51.7",
+          "title": "Cardiomegaly",
+          "reason": "Cardiomegaly is explicitly mentioned in the clinical note and I51.7 is the specific code for Cardiomegaly.",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Bilateral leg edema",
+          "evidence": "bilateral leg swelling",
+          "code": "R60.1",
+          "title": "Generalized oedema",
+          "reason": "Bilateral leg swelling due to congestive cardiac failure is best represented by generalized oedema",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 13.452073416999992
+    }
+  },
+  {
+    "id": "S13",
+    "specialty": "Neurology",
+    "reference": [
+      "I63.9",
+      "I10"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "I63.0",
+          "title": "Cerebral infarction due to thrombosis of middle cerebral artery",
+          "evidence": "L MCA territory infarct",
+          "valid": true
+        },
+        {
+          "code": "I10.0",
+          "title": "Essential (primary) hypertension",
+          "evidence": "background hypertension",
+          "valid": false
+        }
+      ],
+      "seconds": 1.4313569160000044
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Ischaemic stroke",
+          "evidence": "L MCA territory infarct",
+          "code": "I63.9",
+          "title": "Cerebral infarction, unspecified",
+          "reason": "Cerebral infarction, unspecified, due to ischaemic stroke diagnosis",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Essential hypertension",
+          "evidence": "known HTN, background hypertension",
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "reason": "Patient has essential (primary) hypertension",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Right-sided hemiparesis",
+          "evidence": "R-sided weakness, R hemiparesis power 2/5",
+          "code": "G81.1",
+          "title": "Spastic hemiplegia",
+          "reason": "Spastic hemiplegia is a condition where there is weakness or paralysis of one side of the body, which is consistent with the patient's right-sided hemiparesis with power 2/5, indicating some level of spasticity due to the ischemic stroke.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 6.029244500000001
+    }
+  },
+  {
+    "id": "S14",
+    "specialty": "Respiratory",
+    "reference": [
+      "J45.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "J45.909",
+          "title": "Asthma, unspecified, uncomplicated",
+          "evidence": "known asthmatic, asthma exacerbation (moderate)",
+          "valid": false
+        }
+      ],
+      "seconds": 0.7916138330000103
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Asthma",
+          "evidence": "known asthmatic",
+          "code": "J45.9",
+          "title": "Asthma, unspecified",
+          "reason": "Asthma exacerbation, type not specified",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Asthma exacerbation, moderate",
+          "evidence": "asthma exacerbation (moderate)",
+          "code": "J45.9",
+          "title": "Asthma, unspecified",
+          "reason": "Asthma exacerbation, moderate, without specification of allergic or nonallergic type",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.6672465410000004
+    }
+  },
+  {
+    "id": "S15",
+    "specialty": "Infectious Diseases",
+    "reference": [
+      "B24"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "B20.9",
+          "title": "Human immunodeficiency virus [HIV] disease",
+          "evidence": "HIV disease on ART, stable",
+          "valid": true
+        }
+      ],
+      "seconds": 1.5783562079999973
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Human immunodeficiency virus disease on antiretroviral therapy, stable",
+          "evidence": "HIV disease on ART, stable",
+          "code": "B24",
+          "title": "Unspecified human immunodeficiency virus [HIV] disease",
+          "reason": "HIV disease on ART, stable, without specified conditions",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.3814032499999884
+    }
+  },
+  {
+    "id": "S16",
+    "specialty": "Respiratory",
+    "reference": [
+      "A15.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "A15.0",
+          "title": "Pulmonary tuberculosis, bacteriologically confirmed",
+          "evidence": "Sputum AFB smear positive x2, Dx: pulmonary tuberculosis, smear positive",
+          "valid": true
+        }
+      ],
+      "seconds": 0.922307832999999
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "pulmonary tuberculosis",
+          "evidence": "Dx: pulmonary tuberculosis, smear positive",
+          "code": "A15.0",
+          "title": "Tuberculosis of lung, confirmed by sputum microscopy with or without culture",
+          "reason": "Pulmonary tuberculosis confirmed by sputum microscopy",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.0135121660000004
+    }
+  },
+  {
+    "id": "S17",
+    "specialty": "Nephrology",
+    "reference": [
+      "N18.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "N18.9",
+          "title": "Chronic kidney disease, unspecified",
+          "evidence": "Dx: chronic kidney disease",
+          "valid": true
+        }
+      ],
+      "seconds": 1.1446087499999995
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Chronic kidney disease",
+          "evidence": "Dx: chronic kidney disease",
+          "code": "N18.4",
+          "title": "Chronic kidney disease, stage 4",
+          "reason": "Raised creatinine 4.2mg/dl indicates severe kidney impairment, consistent with stage 4 chronic kidney disease",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Essential hypertension",
+          "evidence": "known HTN",
+          "code": "I10",
+          "title": "Essential (primary) hypertension",
+          "reason": "Patient has essential hypertension",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Hyperplasia of prostate is not mentioned, but bilaterally small kidneys are, so: Bilateral small kidney",
+          "evidence": "Bilaterally small kidneys on USS",
+          "code": "N27.1",
+          "title": "Small kidney, bilateral",
+          "reason": "Bilateral small kidney mentioned in clinical note",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Elevated creatinine",
+          "evidence": "raised creatinine 4.2mg/dl",
+          "code": "N18.9",
+          "title": "Chronic kidney disease, unspecified",
+          "reason": "Diagnosis of chronic kidney disease",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Elevated urea",
+          "evidence": "urea 98",
+          "code": "E72.2",
+          "title": "Disorders of urea cycle metabolism",
+          "reason": "Elevated urea level is related to disorders of urea cycle metabolism, but more specifically in this context, it indicates an issue with kidney function, and E72.2 is the closest match for elevated urea in the provided list, given the context of kidney disease.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 10.190168000000005
+    }
+  },
+  {
+    "id": "S18",
+    "specialty": "Gynaecology",
+    "reference": [
+      "D25.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "D25.0",
+          "title": "Leiomyoma of uterus",
+          "evidence": "Dx: uterine leiomyomata",
+          "valid": true
+        }
+      ],
+      "seconds": 0.8400493330000026
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Uterine leiomyomata",
+          "evidence": "Dx: uterine leiomyomata",
+          "code": "D25.1",
+          "title": "Intramural leiomyoma of uterus",
+          "reason": "Intramural uterine fibroids (leiomyomata) are specified in the clinical note",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Heavy menstrual bleeding",
+          "evidence": "heavy menstrual bleeding x 2yrs",
+          "code": "N92.4",
+          "title": "Excessive bleeding in the premenopausal period",
+          "reason": "Heavy menstrual bleeding in premenopausal period",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Abdominal swelling",
+          "evidence": "abdominal swelling",
+          "code": "R19.0",
+          "title": "Intra-abdominal and pelvic swelling, mass and lump",
+          "reason": "Abdominal swelling due to bulky uterus with multiple intramural uterine fibroids",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Intramural uterine fibroids",
+          "evidence": "multiple intramural uterine fibroids",
+          "code": "D25.1",
+          "title": "Intramural leiomyoma of uterus",
+          "reason": "Intramural uterine fibroids match the description of intramural leiomyoma of uterus",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Uterine enlargement",
+          "evidence": "Bulky irregular uterus ~20/40 size",
+          "code": "N85.2",
+          "title": "Hypertrophy of uterus",
+          "reason": "Uterine enlargement due to leiomyomata (fibroids) is best represented by hypertrophy of uterus",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 9.140549666000005
+    }
+  },
+  {
+    "id": "S19",
+    "specialty": "Surgical Oncology",
+    "reference": [
+      "C50.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "C50.9",
+          "title": "Malignant neoplasm of breast, unspecified",
+          "evidence": "carcinoma of the left breast, invasive ductal carcinoma",
+          "valid": true
+        }
+      ],
+      "seconds": 1.4082718329999917
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "invasive ductal carcinoma of the left breast",
+          "evidence": "Trucut biopsy: invasive ductal carcinoma",
+          "code": "C50.9",
+          "title": "Malignant neoplasm: Breast, unspecified",
+          "reason": "Invasive ductal carcinoma of the left breast, no specific quadrant mentioned",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.724883333000005
+    }
+  },
+  {
+    "id": "S20",
+    "specialty": "Endocrinology",
+    "reference": [
+      "E05.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "E05.0",
+          "title": "Thyrotoxicosis factitia",
+          "evidence": "Dx: thyrotoxicosis",
+          "valid": true
+        }
+      ],
+      "seconds": 0.9917814170000055
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "thyrotoxicosis",
+          "evidence": "Dx: thyrotoxicosis",
+          "code": "E05.9",
+          "title": "Thyrotoxicosis, unspecified",
+          "reason": "Thyrotoxicosis unspecified, no specific type mentioned",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.1184877500000003
+    }
+  },
+  {
+    "id": "S21",
+    "specialty": "General Surgery",
+    "reference": [
+      "K80.2"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "K80.0",
+          "title": "Calculus of gallbladder without obstruction",
+          "evidence": "Dx: symptomatic cholelithiasis without cholecystitis",
+          "valid": true
+        }
+      ],
+      "seconds": 0.8878918330000015
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Symptomatic cholelithiasis without cholecystitis",
+          "evidence": "Dx: symptomatic cholelithiasis without cholecystitis",
+          "code": "K80.2",
+          "title": "Calculus of gallbladder without cholecystitis",
+          "reason": "Symptomatic cholelithiasis without cholecystitis matches calculus of gallbladder without cholecystitis",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.3007910829999894
+    }
+  },
+  {
+    "id": "S22",
+    "specialty": "Neurology",
+    "reference": [
+      "G40.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "G40.9",
+          "title": "Epilepsy, unspecified",
+          "evidence": "Dx: epilepsy",
+          "valid": true
+        }
+      ],
+      "seconds": 1.2011718330000003
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Epilepsy",
+          "evidence": "Dx: epilepsy",
+          "code": "G40.6",
+          "title": "Grand mal seizures, unspecified (with or without petit mal)",
+          "reason": "Grand mal seizures are another term for generalized tonic-clonic seizures",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.033415874999977
+    }
+  },
+  {
+    "id": "S23",
+    "specialty": "Orthopaedics",
+    "reference": [
+      "S82.2"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "S82.2",
+          "title": "Fracture of shaft of tibia",
+          "evidence": "closed midshaft fracture of R tibia",
+          "valid": true
+        }
+      ],
+      "seconds": 1.0271126250000089
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "closed fracture of right tibial shaft",
+          "evidence": "X-ray: closed midshaft fracture of R tibia",
+          "code": "S82.2",
+          "title": "Fracture of shaft of tibia",
+          "reason": "Specific code for closed fracture of tibial shaft",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.4821241670000016
+    }
+  },
+  {
+    "id": "S24",
+    "specialty": "Gynaecology",
+    "reference": [
+      "N97.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "N97.0",
+          "title": "Unexplained infertility",
+          "evidence": "inability to conceive x 4yrs despite regular unprotected intercourse, cause not yet established",
+          "valid": true
+        }
+      ],
+      "seconds": 1.0316931659999828
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "primary infertility",
+          "evidence": "inability to conceive x 4yrs despite regular unprotected intercourse",
+          "code": "N97.9",
+          "title": "Female infertility, unspecified",
+          "reason": "Primary infertility, cause not yet established, so unspecified",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 2.9187757920000004
+    }
+  },
+  {
+    "id": "S25",
+    "specialty": "Obstetrics",
+    "reference": [
+      "O21.1"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "O21.1",
+          "title": "Hyperemesis gravidarum with metabolic disturbance",
+          "evidence": "Dx: hyperemesis gravidarum with dehydration and hypokalaemia",
+          "valid": true
+        }
+      ],
+      "seconds": 1.254529292000021
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "hyperemesis gravidarum with dehydration and hypokalemia",
+          "evidence": "Dx: hyperemesis gravidarum with dehydration and hypokalaemia",
+          "code": "O21.1",
+          "title": "Hyperemesis gravidarum with metabolic disturbance",
+          "reason": "Hyperemesis gravidarum with metabolic disturbance (dehydration and hypokalemia)",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 6.211922000000021
+    }
+  },
+  {
+    "id": "S26",
+    "specialty": "Internal Medicine",
+    "reference": [
+      "A01.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "A01.0",
+          "title": "Typhoid fever",
+          "evidence": "Dx: typhoid fever",
+          "valid": true
+        }
+      ],
+      "seconds": 3.050614834000007
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Typhoid fever",
+          "evidence": "Dx: typhoid fever",
+          "code": "A01.0",
+          "title": "Typhoid fever",
+          "reason": "Diagnosis of typhoid fever",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Fever",
+          "evidence": "fever x 10/7",
+          "code": "A01.0",
+          "title": "Typhoid fever",
+          "reason": "Typhoid fever diagnosed",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Headache",
+          "evidence": "headache",
+          "code": "R51",
+          "title": "Headache",
+          "reason": "Headache is a non-specific symptom, and R51 is the most general code for headache, which fits best in this context without further specification.",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Abdominal pain",
+          "evidence": "abdominal pain",
+          "code": "R10.4",
+          "title": "Other and unspecified abdominal pain",
+          "reason": "Abdominal pain is mentioned without specification of location",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Constipation",
+          "evidence": "constipation",
+          "code": "K59.0",
+          "title": "Constipation",
+          "reason": "Direct mention of constipation in clinical note",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Relative bradycardia",
+          "evidence": "Relative bradycardia",
+          "code": "R00.1",
+          "title": "Bradycardia, unspecified",
+          "reason": "Relative bradycardia is a type of bradycardia",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 9.909591291999998
+    }
+  },
+  {
+    "id": "S27",
+    "specialty": "ENT",
+    "reference": [
+      "H66.9"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "H65.1",
+          "title": "Acute otitis media, right ear",
+          "evidence": "Dx: otitis media, right",
+          "valid": true
+        }
+      ],
+      "seconds": 1.168127999999997
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "otitis media, right",
+          "evidence": "Dx: otitis media, right",
+          "code": "H66.0",
+          "title": "Acute suppurative otitis media",
+          "reason": "Acute suppurative otitis media is the most specific diagnosis given the symptoms of ear pain, fever, and a bulging, hyperaemic tympanic membrane (TM) without discharge, indicating a likely bacterial infection.",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.1140535420000086
+    }
+  },
+  {
+    "id": "S28",
+    "specialty": "Urology",
+    "reference": [
+      "C61"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "C61.9",
+          "title": "Malignant neoplasm of prostate",
+          "evidence": "Dx: carcinoma of the prostate",
+          "valid": false
+        }
+      ],
+      "seconds": 2.14031808300002
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "carcinoma of the prostate",
+          "evidence": "TRUS biopsy: adenocarcinoma of prostate, Gleason 4+4",
+          "code": "C61",
+          "title": "Malignant neoplasm of prostate",
+          "reason": "Malignant neoplasm of prostate matches the diagnosis of carcinoma of the prostate",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "lower urinary tract symptoms",
+          "evidence": "LUTS",
+          "code": "R39.8",
+          "title": "Other and unspecified symptoms and signs involving the urinary system",
+          "reason": "Lower urinary tract symptoms (LUTS) is a non-specific symptom that does not fit into the other provided urinary system codes, so it is classified under other and unspecified symptoms and signs involving the urinary system",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "low back pain",
+          "evidence": "low back pain",
+          "code": "M54.5",
+          "title": "Low back pain",
+          "reason": "Direct match for low back pain",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "weight loss",
+          "evidence": "weight loss",
+          "code": "R63.4",
+          "title": "Abnormal weight loss",
+          "reason": "Patient is experiencing weight loss, which is a symptom",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 10.675503874999995
+    }
+  },
+  {
+    "id": "S29",
+    "specialty": "Haematology",
+    "reference": [
+      "D50.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "D50.0",
+          "title": "Iron deficiency anaemia secondary to chronic blood loss",
+          "evidence": "iron deficiency anaemia secondary to chronic blood loss (menorrhagia)",
+          "valid": true
+        }
+      ],
+      "seconds": 1.0376107079999928
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "Iron deficiency anaemia",
+          "evidence": "Dx: iron deficiency anaemia secondary to chronic blood loss (menorrhagia)",
+          "code": "D50.0",
+          "title": "Iron deficiency anaemia secondary to blood loss (chronic)",
+          "reason": "Iron deficiency anaemia secondary to chronic blood loss (menorrhagia)",
+          "status": "awaiting approval"
+        },
+        {
+          "term": "Menorrhagia",
+          "evidence": "menorrhagia x 1yr",
+          "code": "N92.4",
+          "title": "Excessive bleeding in the premenopausal period",
+          "reason": "Menorrhagia is excessive bleeding in the premenopausal period",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.9584812089999906
+    }
+  },
+  {
+    "id": "S30",
+    "specialty": "Internal Medicine",
+    "reference": [
+      "N39.0"
+    ],
+    "plain": {
+      "codes": [
+        {
+          "code": "N30.0",
+          "title": "Acute cystitis",
+          "evidence": "Dx: urinary tract infection",
+          "valid": true
+        }
+      ],
+      "seconds": 0.8848723750000063
+    },
+    "rag": {
+      "conditions": [
+        {
+          "term": "urinary tract infection",
+          "evidence": "Dx: urinary tract infection",
+          "code": "N39.0",
+          "title": "Urinary tract infection, site not specified",
+          "reason": "Urinary tract infection, site not specified",
+          "status": "awaiting approval"
+        }
+      ],
+      "seconds": 3.254673999999999
+    }
+  }
+]
